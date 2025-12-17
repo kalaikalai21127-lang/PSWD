@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: grey;
+    padding: 20px;
+}
+
+
+
+form {
+    background:#ffffff;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+input, textarea, button {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+
+button {
+    background-color:hex;
+    color: grey;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+}
+
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #999;
+    text-align: center;
+}
+
+th {
+    background:red ;
+}

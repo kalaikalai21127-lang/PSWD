@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Donation Platform</title>
+    <link rel="stylesheet" href="kalai.css">
+</head>
+<body>
+
+<h1 style="text-align: center; color: blue;">Donation Platform</h1>
+
+<form action="kalai.php" method="POST" style="text-align: center;">
+
+    <label>Name:</label>
+    <input type="text" name="name" placeholder="Enter your name" required><br><br>
+
+    <label>Email:</label>
+    <input type="email" name="email" placeholder="Enter your email" required><br><br>
+
+    <label>Donation Amount (₹):</label>
+    <input type="number" name="amount" placeholder="Minimum Rs:50" min="50" required><br><br>
+
+    <label>Message:</label>
+    <textarea name="message" rows="3"></textarea><br><br>
+
+    <button type="submit">Submit</button>
+</form>
+
+<style>
+button:hover {
+    background-color: blue;
+    color: white;
+}
+</style>
+
+<h2 style="text-align: center; color: blue;">Donation Statistics</h2>
+
+<table border="1" style="margin: auto;">
+    <tr>
+        <th>Donor Name</th>
+        <th>Email</th>
+        <th>Amount (₹)</th>
+        <th>Message</th>
+    </tr>
+
+    <!-- Sample Entry (Static) -->
+    <tr>
+        <td>Example Donor</td>
+        <td>example@mail.com</td>
+        <td>500</td>
+        <td>Happy to help!</td>
+    </tr>
+</table>
+
+</body>
+</html>
